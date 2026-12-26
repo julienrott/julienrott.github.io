@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --color-ink: #f2f5f7;
+  --color-ink-dim: #9fb0bb;
+  --color-bg: #0b1419;
+  --color-surface: #10202a;
+  --color-line: rgba(255, 255, 255, 0.09);
+  --color-accent: #2a9d8f;
+  --color-accent-strong: #1d7d72;
+  --color-accent-2: #0b486b;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* nav sticky : les ancres ne doivent pas passer sous la barre */
+section[id] {
+  scroll-margin-top: 5rem;
+}
+
+::selection {
+  background: var(--color-accent);
+  color: #fff;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}

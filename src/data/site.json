@@ -1,0 +1,19 @@
+{
+  "name": "Julien Rott",
+  "role": "Développeur web & applications mobiles",
+  "tagline": "Je conçois et développe des sites, des applications et des outils sur mesure — du prototype à la mise en production.",
+  "location": "Évian-les-Bains, France",
+  "email": "contact@julienrott.fr",
+  "github": "https://github.com/julienrott",
+  "twitter": "https://twitter.com/julienrott",
+  "about": [
+    "Développeur depuis plus de 15 ans, je conçois des produits web et mobiles de bout en bout : architecture, développement, déploiement et automatisation.",
+    "J'aime les projets concrets, livrés proprement : une application mobile qui sert tous les jours, un site vitrine rapide et bien référencé, ou une chaîne d'automatisation qui fait gagner du temps."
+  ],
+  "skills": ["Astro", "TypeScript", "Flutter", "Supabase", "Python", "Node.js", "GitHub Actions", "Automatisation IA"],
+  "education": {
+    "degree": "Master 2",
+    "school": "ITIN — Cergy",
+    "year": 2007
+  }
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "name": "EasyLoto",
+    "tag": "Application mobile",
+    "description": "Application Flutter (iOS / Android) pour créer ses cartons de loto, les scanner et suivre les tirages en direct. Simple, gratuite, sans publicité.",
+    "url": "https://julienrott.fr/easyloto-docs/",
+    "linkLabel": "Découvrir EasyLoto",
+    "tags": ["Flutter", "iOS", "Android", "Supabase"]
+  },
+  {
+    "name": "LémanLoop",
+    "tag": "Projet",
+    "description": "Projet de réseau de maglev suspendu panoramique autour du lac Léman : Genève, Lausanne, Montreux, Évian, Thonon. Silencieux, zéro émission, vue spectaculaire.",
+    "url": "https://julienrott.fr/lemanloop/",
+    "linkLabel": "Voir le projet",
+    "tags": ["Concept", "Web", "Design"]
+  }
+]

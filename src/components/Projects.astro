@@ -1,0 +1,42 @@
+---
+import projects from '../data/projects.json';
+---
+
+<section id="projets" class="mx-auto max-w-5xl px-5 py-24">
+  <h2 class="text-xs font-semibold tracking-[0.22em] text-[var(--color-accent)] uppercase">
+    Projets
+  </h2>
+  <p class="mt-3 max-w-2xl text-2xl font-semibold tracking-tight sm:text-3xl">
+    Deux réalisations à découvrir.
+  </p>
+
+  <div class="mt-10 grid gap-6 md:grid-cols-2">
+    {
+      projects.map((p) => (
+        <article class="group flex flex-col rounded-2xl border border-[var(--color-line)] bg-[var(--color-surface)] p-6 transition hover:border-[var(--color-accent)]/60">
+          <span class="text-xs font-semibold tracking-[0.18em] text-[var(--color-ink-dim)] uppercase">
+            {p.tag}
+          </span>
+          <h3 class="mt-2 text-2xl font-bold tracking-tight">{p.name}</h3>
+          <p class="mt-3 flex-1 text-[15px] leading-relaxed text-[var(--color-ink-dim)]">
+            {p.description}
+          </p>
+          <ul class="mt-5 flex flex-wrap gap-2">
+            {p.tags.map((t) => (
+              <li class="rounded-full border border-[var(--color-line)] px-3 py-1 text-xs text-[var(--color-ink-dim)]">
+                {t}
+              </li>
+            ))}
+          </ul>
+          <a
+            href={p.url}
+            class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[var(--color-accent)] transition group-hover:gap-3"
+          >
+            {p.linkLabel}
+            <span aria-hidden="true">→</span>
+          </a>
+        </article>
+      ))
+    }
+  </div>
+</section>
