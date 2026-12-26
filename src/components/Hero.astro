@@ -1,0 +1,50 @@
+---
+import site from '../data/site.json';
+---
+
+<section id="top" class="relative flex min-h-[100svh] items-center overflow-hidden pt-16">
+  <div
+    class="pointer-events-none absolute inset-0 bg-[radial-gradient(60%_50%_at_70%_20%,rgba(42,157,143,.18),transparent_70%),radial-gradient(50%_40%_at_20%_90%,rgba(11,72,107,.35),transparent_70%)]"
+    aria-hidden="true"
+  >
+  </div>
+
+  <div class="relative mx-auto grid w-full max-w-5xl gap-12 px-5 md:grid-cols-[1.4fr_1fr] md:items-center">
+    <div>
+      <p class="text-xs font-semibold tracking-[0.22em] text-[var(--color-accent)] uppercase">
+        {site.role}
+      </p>
+      <h1 class="mt-4 text-4xl leading-tight font-bold tracking-tight sm:text-6xl">
+        {site.name}
+      </h1>
+      <p class="mt-6 max-w-xl text-lg leading-relaxed text-[var(--color-ink-dim)]">
+        {site.tagline}
+      </p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a
+          href="#projets"
+          class="rounded-full bg-[var(--color-accent-strong)] px-6 py-3 text-sm font-semibold text-white transition hover:brightness-110"
+        >
+          Voir mes projets
+        </a>
+        <a
+          href="#contact"
+          class="rounded-full border border-white/25 bg-white/10 px-6 py-3 text-sm font-semibold transition hover:bg-white/10"
+        >
+          Me contacter
+        </a>
+      </div>
+    </div>
+
+    <div class="hidden justify-self-end md:block">
+      <img
+        src="/portrait.jpg"
+        alt="Portrait de Julien Rott"
+        width="280"
+        height="280"
+        loading="eager"
+        class="aspect-square w-64 rounded-2xl border border-[var(--color-line)] object-cover grayscale-[35%]"
+      />
+    </div>
+  </div>
+</section>
